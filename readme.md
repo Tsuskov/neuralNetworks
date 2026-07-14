@@ -43,3 +43,6 @@ Update the model's parameters in the opposite direction of the gradient.
 Benefits:
 Efficient with large datasets.
 Helps avoid local minima by introducing randomness.
+
+---
+*Imported to GitHub in July 2026 from my local archive — commit dates reflect the original file modification times from 2024.*
